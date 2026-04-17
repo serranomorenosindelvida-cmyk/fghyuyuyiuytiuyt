@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mundo de los Arboles</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="accessOverlay" class="overlay">
+      <div class="overlay-card">
+        <h1>Bienvenido a Mundo de los Arboles</h1>
+        <p>Para entrar, completa tus datos:</p>
+        <form id="accessForm" novalidate>
+          <label for="nameInput">Nombre</label>
+          <input id="nameInput" name="name" type="text" required />
+
+          <label for="emailInput">Gmail</label>
+          <input
+            id="emailInput"
+            name="email"
+            type="email"
+            placeholder="ejemplo@gmail.com"
+            required
+          />
+
+          <label for="birthInput">Fecha de nacimiento</label>
+          <input id="birthInput" name="birthDate" type="date" required />
+
+          <button type="submit" class="primary-btn">Entrar</button>
+          <p id="formMessage" class="message" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <header class="hero">
+      <h1>Mundo de los Arboles</h1>
+      <p>Aprende de forma simple como surgieron los arboles y por que son clave.</p>
+      <a href="#primeros-arboles" class="link-btn">Aprender sobre arboles</a>
+    </header>
+
+    <main>
+      <section id="que-es">
+        <h2>Que es un arbol</h2>
+        <p>
+          Un arbol es una planta con tronco lenoso, ramas y hojas. Sus partes
+          principales son raices, tronco y copa. A diferencia de plantas mas
+          pequenas, los arboles pueden vivir muchos anos y crecer bastante.
+        </p>
+      </section>
+
+      <section id="primeros-arboles">
+        <h2>Primeros arboles y evolucion</h2>
+        <p>
+          El primer arbol reconocido por la ciencia es Archaeopteris, que
+          aparecio hace unos 370 millones de anos. Formo los primeros bosques y
+          ayudo a transformar el planeta.
+        </p>
+        <p>
+          Con millones de anos, los arboles fueron cambiando por variaciones,
+          seleccion natural y separacion de poblaciones, dando lugar a muchas
+          especies distintas.
+        </p>
+      </section>
+
+      <section id="tipos">
+        <h2>Tipos de arboles</h2>
+        <ul>
+          <li>Arboles con flores y sin flores.</li>
+          <li>Arboles de hoja perenne y de hoja caduca.</li>
+          <li>Arboles adaptados a distintos climas y suelos.</li>
+        </ul>
+      </section>
+
+      <section id="curiosidades">
+        <h2>Curiosidades</h2>
+        <p>
+          Existen arboles gigantes, especies que viven miles de anos y arboles
+          capaces de sobrevivir en condiciones extremas.
+        </p>
+      </section>
+
+      <section id="galeria">
+        <h2>Galeria</h2>
+        <p class="gallery-list">Cerezo · Nogal · Olivo · Palmera · Pino</p>
+        <div class="gallery-carousel">
+          <div id="galleryStage" class="gallery-stage"></div>
+          <div class="gallery-panel">
+            <p id="galleryTitle" class="gallery-title"></p>
+            <p id="gallerySubtitle" class="gallery-subtitle"></p>
+            <div class="gallery-controls">
+              <button id="galleryPrev" class="gallery-arrow" aria-label="Anterior">
+                &#8592;
+              </button>
+              <button id="galleryNext" class="gallery-arrow" aria-label="Siguiente">
+                &#8594;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="compra">
+        <h2>Tienda de arboles</h2>
+        <p id="ageNotice" class="age-notice"></p>
+        <button id="buyButton" class="primary-btn">Comprar arbol</button>
+      </section>
+
+      <section id="interactivo">
+        <div class="moving-zone">
+          <button id="movingButton" class="moving-btn">haz clip aqui</button>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Tienes dudas o quieres saber mas?</p>
+        <p>Telefono: 623 26 85 80</p>
+        <p>Descripcion: Venta de arboles o informacion</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
